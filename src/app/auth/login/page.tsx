@@ -27,7 +27,7 @@ export default function LoginPage() {
         }
 
         console.log("Login submitted:", formData);
-        router.push("/");
+        router.push("/dashboard");
     };
 
     const isFormValid = formData.email && formData.password;
